@@ -1,0 +1,127 @@
+body{background-color: aqua;}
+nav{text-decoration: none;
+    background-color: aquamarine;
+    display: flex;
+    border: 15px;
+    justify-content: right;
+    width: auto;
+}
+
+nav a{color: white;
+    padding: 2%;
+    font-size: 20px;
+    font-weight: bold;
+}
+nav :hover{background: #2bab0d;
+    border-radius: 1px;
+}
+@media(max-width: 600px){
+    #plp{
+        width: 100%;
+        background-color: lawngreen;
+    }
+    body{
+        background-color: brown;
+    }
+}
+aside{
+    text-align: center;
+}
+#plp{background-color: blueviolet;
+    display: flex;
+    /*align-items: center;
+    min-height: 100vh;*/
+    justify-content: space-between;
+}
+
+#plp .plpH2{font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    display: inline;
+
+}
+img{
+    width: 100%;
+    height: 50%;
+}
+nav :hover .course-menu{
+    display: block;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: -15px;
+}
+#modules{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    padding: 10px;
+    background-color: darkcyan;
+}
+#modules > ol{font-style: italic;
+    background-color: darkgray;
+    border: 6px dotted blue;
+    row-gap: 5px;
+    font-size: 20px;
+}
+#modules,h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+table, th, td{
+    border: 2px solid black;
+    box-sizing: border-box;
+}
+
+.registry{
+    background-color: darkcyan;
+    border: 6px dotted blue;
+}
+.footer{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: aliceblue;
+    border: 1px solid black;
+    padding: 1px;
+}
+#outputDisplay{
+    width: 100%;
+    padding: 30px;
+    text-align: left;
+
+}
+#calculator{
+    font-family:Arial;
+    background-color:#1E1A4D;
+    border-radius: 20px;
+    max-width: 500px;
+    overflow: hidden;
+}
+#keys{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    padding: 10px;
+
+}
+.form-btn{
+    width: 150px;
+    height: 50px;
+    border: none;
+    padding: 10px 20px;
+
+}
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+button:hover{
+    background-color:#8E51FF;
+}
+button:active{
+    background-color:#96F7E4;
+}
+.operatorBtn{
+    background-color:#6A7282;
+}

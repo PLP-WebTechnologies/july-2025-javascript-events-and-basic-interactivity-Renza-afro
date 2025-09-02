@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to build accessible and SEO-friendly web pages.">
+    <link rel="stylesheet" href="style.css">
+    <title>CSS Layouts & Responsive with Javascript Web Design</title>
+    
+</head>
+
+<body>
+    <header>
+        <!-- navigation bar menu-->
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#Contact">CONTACT</a>
+            <a href="#courses">COURSES</a>
+        </nav>
+       <h1><marquee>RESPONSIVE WEBSITE USING JAVASCRIPT, HTML AND CSS</marquee></h1> 
+    </header>
+      
+    <!--paragrath name plp section-->
+    <section id="plp">
+<!--       <h2 class="plpH2"><i>Learn Project</i></h2><br> -->
+        <p>We are a Pan-African social impact organization on a mission to unlock Africa's potential by training 1 million developers. Through accessible tech education,
+         we empower young Africans to thrive in a competitive global economy while driving innovation and sustainability..</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWtvSH9W_5CKpmz3U8s1i2nqks_NVPL2RNrw&s" alt="Coding">
+    </section>
+
+    <!--aside paragrath-->
+    <aside>
+        <p>HTML, CSS and JavaScripst Responsive Website</p>
+    </aside>
+
+    <!--section of orded list called modules-->
+    <section id="modules">
+        <h2><span style="color: navy;">Software Development Modules in PLP</span></h2>
+        <ol>
+            <li>Software Engineering</li>
+            <li>Web Development</li>
+            <li>Python</li>
+            <li>Database Design</li>
+            <li>Personal Skills</li>
+        </ol>
+    </section><br>
+
+    <!--table and its rows-->
+    <table>
+      <tr>
+         <th>Name</th>
+         <th>Age</th>
+      </tr>
+      <tr>
+         <td>Ratsoane</td>
+         <td>18</td>
+        </tr>
+      <tr>
+         <td>Andile</td>
+         <td>30</td>
+      </tr>
+    </table><br>
+    <p id="output"></p>
+
+
+    <!-- registry form-->
+     <h3 id="myH2"></h3>
+     <form class="registry" id="myForm">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" name="fname" placeholder="Enter your First Name"><br>
+      <label for="lname">Last Name:</label>
+      <input type="text" id="lname" name="lname" placeholder="Enter your Last Name"><br>
+      <label for="email">Email</label>      
+      <input type="email" id="email" name="email" placeholder="Enter your Email"><br>
+      <label for="gender">Select Gender:</label><br>
+      <input type="radio" id="male" name="fav_language" value="Male">
+      <label for="male">Male</label><br>
+      <input type="radio" id="female" name="fav_language" value="Female">
+      <label for="female">Female</label><br>
+      <label for="PLP">Project:</label>
+      <input type="text" id="project" name="project" value="PLP" readonly><br><br>
+      <!--<input type="Submit"> -->
+      <button onclick="callMe()" class="form-btn">Submit</button>
+      <p id="errorMessage" style="color: red;"></p>
+      <p id="validationMessage"></p>
+    </fieldset>
+</form><br>
+
+<h1>My Online Calculator</h1>
+<div id="calculator">
+    <input id="outputDisplay" readonly>
+    <div id="keys">
+        <button onclick="appendTodisplay('+')" class="operatorBtn">+</button>
+        <button onclick="appendTodisplay('7')">7</button>
+        <button onclick="appendTodisplay('8')">8</button>
+        <button onclick="appendTodisplay('9')">9</button>
+        <button onclick="appendTodisplay('-')" class="operatorBtn">-</button>
+        <button onclick="appendTodisplay('4')">4</button>
+        <button onclick="appendTodisplay('5')">5</button>
+        <button onclick="appendTodisplay('6')">6</button>
+        <button onclick="appendTodisplay('*')" class="operatorBtn">*</button>
+        <button onclick="appendTodisplay('1')">1</button>
+        <button onclick="appendTodisplay('2')">2</button>
+        <button onclick="appendTodisplay('3')">3</button>
+        <button onclick="appendTodisplay('/')" class="operatorBtn">/</button>
+        <button onclick="appendTodisplay('0')">0</button>
+        <button onclick="appendTodisplay('.')">.</button>
+        <button onclick="equal()" >=</button>
+        <button onclick="Clear()" class="operatorBtn">C</button>
+
+    </div>
+
+</div>
+<br>
+    <!--website footer with developer name and his  github link-->
+    <footer class="footer">
+        <p>© 2025 Renza-Afro@Github | <a href="https://github.com/Renza-afro" target="_blank">Follow me on Github</a></p>
+    </footer>
+
+    <!--javascript link-->
+    <script src="script.js"></script>
+</body>
+</html>
+
